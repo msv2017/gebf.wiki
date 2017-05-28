@@ -1,4 +1,4 @@
-Following code will define grammar to catch constructs that produce the very same output for given formula.
+The following code defines grammar that produces expressions with the very same output for given test formula.
 
 	var lang = {
 		entry: "<expr>",
