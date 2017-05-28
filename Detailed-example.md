@@ -18,7 +18,7 @@ The following code defines grammar that produces expressions with the very same 
 		}
 	};
 
-    // we are going to prove that given grammar can produce this formula: sin(2*x)
+    // we are going to prove that given grammar can produce a formula sin(2*x)
 	var testFunc = x => 2 * Math.sin(x) * Math.cos(x); 
 	var testPoints = [-1, -.9, -.8, -.76, -.72, -.68, -.64, -.4, -.2, 0, .2, .4, .63, .72, .81, .9, .93, .96, .99, 1];
 	var testResults = testPoints.map(x => testFunc(x));
@@ -29,6 +29,6 @@ The following code defines grammar that produces expressions with the very same 
 
 	console.log(result);
 
-After a while, it produces following result:
+After a while, it produces the following result:
 
     [ 'sin(2 * x)', 'sin(x * 2)', 'sin(x + x)' ]
