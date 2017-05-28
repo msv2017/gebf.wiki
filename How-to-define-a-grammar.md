@@ -1,6 +1,6 @@
 **Grammar definition**
 
-A text wrapped with `<` and `>` is considered as a token and as terminal otherwise.
+A text wrapped with `<` and `>` is considered as a token and terminal otherwise.
 
 Tokens are expandable grammar expressions and terminals are not.
 
@@ -30,7 +30,7 @@ Terminals can be binded to actual javascript functions with `bindings` key.
 		'<op>': ['+', '-'],
 	};
 
-Can produce infinite expressions as follow:
+Can produce infinite expressions as follows:
 
 			1 + x
 			x - 1
