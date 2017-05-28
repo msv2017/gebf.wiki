@@ -1,8 +1,4 @@
-This module was created to play with grammar evolution ideas.
-
-Simply saying it is a brute-force generator for given grammar with ability to catch matching constructs.
-
-For instance, following code will define grammar to catch constructs that produce the very same output for given formula.
+Following code will define grammar to catch constructs that produce the very same output for given formula.
 
 	var lang = {
 		entry: "<expr>",
