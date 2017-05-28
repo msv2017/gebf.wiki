@@ -1,16 +1,18 @@
 This module was created to play with grammar evolution ideas.
+
 Simply saying it is a brute-force generator for given grammar with ability to catch matching constructs.
+
 For instance, following code will define grammar to catch constructs that produce the very same output for given formula.
 
 	var lang = {
 		entry: "<expr>",
 		"<expr>": [
-			"<expr><op><expr>",
+			"<expr> <op> <expr>",
 			"<fn>(<expr>)",
 			"<var>",
 			"<const>"
 		],
-		"<op>": ["+", "-", "*","/"],
+		"<op>": ["+", "-", "*", "/"],
 		"<fn>": ["sin", "cos",],
 		"<var>": ["x",],
 		"<const>": ["1", "2"],
@@ -33,4 +35,4 @@ For instance, following code will define grammar to catch constructs that produc
 
 After a while, it produces following result:
 
-    [ 'sin(2*x)', 'sin(x*2)', 'sin(x+x)' ]
+    [ 'sin(2 * x)', 'sin(x * 2)', 'sin(x + x)' ]
