@@ -2,7 +2,7 @@
 
 A text wrapped with `<` and `>` is considered as a token and as terminal otherwise.
 
-Tokens are expandable grammar expressions and terminal are not.
+Tokens are expandable grammar expressions and terminals are not.
 
 Terminals can be binded to actual javascript functions with `bindings` key.
 
