@@ -2,7 +2,7 @@ Behind the curtain the algorithm uses integer array to represent complete gramma
 
 By default the maximum length for expression is 10.
 
-For simple grammar it is more than enough but if it is not just pass one more parameter to the call like this:
+For simple grammar it is more than enough. But if it is not, just pass one more parameter to the call like this:
 
     gebf(lang, testFunc, testPoints, testResults, N);
 
