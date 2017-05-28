@@ -2,7 +2,7 @@ When grammar is defined
 
 	var lang = {...};
 
-One need a test function, points and results as follow:
+One need a test function, points and results as follows:
 
 	var testFunc = x => x + x;
 	var testPoints = [1, 2, ..., N];
